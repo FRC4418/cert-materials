@@ -1,0 +1,11 @@
+case,time_s,mode,demand_v,applied_v,battery_v,sample_age_ms,sample_valid,can_pct,can_rx_errors,loop_ms,browned_out,inhibit
+A,0.00,teleop,2,2,12.5,20,true,23,0,19,false,none
+A,0.20,teleop,2,0,12.4,150,false,23,0,19,false,invalid_sensor
+B,0.00,teleop,2,2,12.5,20,true,22,0,19,false,none
+B,0.20,teleop,2,0,12.5,20,true,22,0,19,false,upper_limit
+C,0.00,auto,2,2,12.4,20,true,25,0,19,false,none
+C,0.20,auto,2,0,5.9,20,true,24,0,19,true,brownout
+D,0.00,auto,2,2,12.4,20,true,25,0,19,false,none
+D,0.20,auto,2,0,12.3,160,false,99,46,19,false,invalid_sensor
+E,0.00,auto,2,2,12.4,20,true,25,0,19,false,none
+E,0.20,auto,2,2,12.4,20,true,25,0,54,false,none
